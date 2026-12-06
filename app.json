@@ -20,10 +20,21 @@
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.anonymous.RNPushTest"
+    },
+    "notification": {
+      "androidMode": "default",
+      "androidCollapsedTitle": "New notification"
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "cbc44f1f-3eda-431d-b62e-61ce40c05b3c"
+      }
+    },
+    "owner": "charan1911"
   }
 }
